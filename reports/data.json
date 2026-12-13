@@ -57449,6 +57449,839 @@
           "target_timestamp": "2026-12-12T07:00:00+00:00",
           "verification_id": "4d0698fb913c921b49e0704ac4ed4552fe92d347b6256808dc24eb896b7df897",
           "verified_at": "2026-12-12T07:42:22.224991+00:00"
+        },
+        {
+          "cross_source_mean": "47462.48",
+          "cross_source_median": "47462.48",
+          "exact_price": "47463.56",
+          "horizon": 3,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.004550963202934191386543644580",
+          "source_timestamp": "2026-12-12T08:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47463.56",
+              "close_time": "2026-12-12T08:00:00+00:00",
+              "high": "47764.77",
+              "low": "47441.48",
+              "open": "47557.31",
+              "open_time": "2026-12-12T07:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "100.85051181"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47461.4",
+              "close_time": "2026-12-12T08:00:00+00:00",
+              "high": "47753.4",
+              "low": "47438.4",
+              "open": "47552.2",
+              "open_time": "2026-12-12T07:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "58.31553408"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T08:00:00+00:00",
+          "verification_id": "5dd499614bd26f00281083cad12e3b341615d8dbefef687be203a17732b327d3",
+          "verified_at": "2026-12-13T00:03:28.858081+00:00"
+        },
+        {
+          "cross_source_mean": "47544.56",
+          "cross_source_median": "47544.56",
+          "exact_price": "47544.22",
+          "horizon": 4,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.001430237234291367929369837475",
+          "source_timestamp": "2026-12-12T09:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47544.22",
+              "close_time": "2026-12-12T09:00:00+00:00",
+              "high": "47549.78",
+              "low": "47358.85",
+              "open": "47463.56",
+              "open_time": "2026-12-12T08:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "147.96897303"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47544.9",
+              "close_time": "2026-12-12T09:00:00+00:00",
+              "high": "47544.9",
+              "low": "47358.8",
+              "open": "47461.5",
+              "open_time": "2026-12-12T08:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "70.91846321"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T09:00:00+00:00",
+          "verification_id": "fb69dfef0c298321d8696bc585c1ec2c4f48c5ce799c046dac6eb58ca37f64ee",
+          "verified_at": "2026-12-13T00:03:28.965610+00:00"
+        },
+        {
+          "cross_source_mean": "47623.675",
+          "cross_source_median": "47623.675",
+          "exact_price": "47624.65",
+          "horizon": 5,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.004094602107040248363865241395",
+          "source_timestamp": "2026-12-12T10:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47624.65",
+              "close_time": "2026-12-12T10:00:00+00:00",
+              "high": "47832.04",
+              "low": "47518",
+              "open": "47544.23",
+              "open_time": "2026-12-12T09:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "213.39803998"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47622.7",
+              "close_time": "2026-12-12T10:00:00+00:00",
+              "high": "47820.4",
+              "low": "47515.4",
+              "open": "47544.0",
+              "open_time": "2026-12-12T09:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "114.66074797"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T10:00:00+00:00",
+          "verification_id": "f60673f1b08eef0714304783117194417ce19fd4fe21e52661578b13cee0e4f0",
+          "verified_at": "2026-12-13T00:03:28.973857+00:00"
+        },
+        {
+          "cross_source_mean": "47693.305",
+          "cross_source_median": "47693.305",
+          "exact_price": "47693.71",
+          "horizon": 6,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.001698351582051191461778545228",
+          "source_timestamp": "2026-12-12T11:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47693.71",
+              "close_time": "2026-12-12T11:00:00+00:00",
+              "high": "47732.43",
+              "low": "47586.95",
+              "open": "47624.65",
+              "open_time": "2026-12-12T10:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "107.12605387"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47692.9",
+              "close_time": "2026-12-12T11:00:00+00:00",
+              "high": "47727.7",
+              "low": "47583.8",
+              "open": "47622.7",
+              "open_time": "2026-12-12T10:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "38.61735996"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T11:00:00+00:00",
+          "verification_id": "e35c69ea743f0a4a616c7b0fd295fc559e27c8245299f42091e8327b46a02f48",
+          "verified_at": "2026-12-13T00:03:28.981789+00:00"
+        },
+        {
+          "cross_source_mean": "47642.985",
+          "cross_source_median": "47642.985",
+          "exact_price": "47646.07",
+          "horizon": 7,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.01295048998294292433608011757",
+          "source_timestamp": "2026-12-12T12:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47646.07",
+              "close_time": "2026-12-12T12:00:00+00:00",
+              "high": "47777",
+              "low": "47625.6",
+              "open": "47693.72",
+              "open_time": "2026-12-12T11:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "103.66401151"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47639.9",
+              "close_time": "2026-12-12T12:00:00+00:00",
+              "high": "47765.0",
+              "low": "47625.5",
+              "open": "47692.9",
+              "open_time": "2026-12-12T11:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "84.74256685"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T12:00:00+00:00",
+          "verification_id": "49296d6149cbd664c3d912ea1a5b2da2477a9de4063364008ec13ddf9ddd7a05",
+          "verified_at": "2026-12-13T00:03:28.989410+00:00"
+        },
+        {
+          "cross_source_mean": "47730.5",
+          "cross_source_median": "47730.5",
+          "exact_price": "47730.6",
+          "horizon": 8,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.0004190192853626088140706676025",
+          "source_timestamp": "2026-12-12T13:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47730.6",
+              "close_time": "2026-12-12T13:00:00+00:00",
+              "high": "47790.14",
+              "low": "47538",
+              "open": "47646.08",
+              "open_time": "2026-12-12T12:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "190.28311942"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47730.4",
+              "close_time": "2026-12-12T13:00:00+00:00",
+              "high": "47780.0",
+              "low": "47523.8",
+              "open": "47639.9",
+              "open_time": "2026-12-12T12:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "117.99388159"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T13:00:00+00:00",
+          "verification_id": "ff352e84585946d563bb1f0884a15c35a5927026feb8c8f38fffdbee2de44913",
+          "verified_at": "2026-12-13T00:03:28.997217+00:00"
+        },
+        {
+          "cross_source_mean": "47834.225",
+          "cross_source_median": "47834.225",
+          "exact_price": "47836.75",
+          "horizon": 9,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.01055729448945812334160321402",
+          "source_timestamp": "2026-12-12T14:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47836.75",
+              "close_time": "2026-12-12T14:00:00+00:00",
+              "high": "47984.73",
+              "low": "47678.19",
+              "open": "47730.59",
+              "open_time": "2026-12-12T13:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "412.48760926"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47831.7",
+              "close_time": "2026-12-12T14:00:00+00:00",
+              "high": "47981.4",
+              "low": "47676.7",
+              "open": "47730.4",
+              "open_time": "2026-12-12T13:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "274.66323034"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T14:00:00+00:00",
+          "verification_id": "5c3762940ca1fbb9780bc6719825f9901a5482022f9266fa12208c575301d78e",
+          "verified_at": "2026-12-13T00:03:29.005128+00:00"
+        },
+        {
+          "cross_source_mean": "48002.0",
+          "cross_source_median": "48002.0",
+          "exact_price": "48003.9",
+          "horizon": 10,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.007916336819299195866838881713",
+          "source_timestamp": "2026-12-12T15:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "48003.9",
+              "close_time": "2026-12-12T15:00:00+00:00",
+              "high": "48194.88",
+              "low": "47834.05",
+              "open": "47836.75",
+              "open_time": "2026-12-12T14:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "399.82850533"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "48000.1",
+              "close_time": "2026-12-12T15:00:00+00:00",
+              "high": "48184.2",
+              "low": "47831.7",
+              "open": "47831.7",
+              "open_time": "2026-12-12T14:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "141.02109640"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T15:00:00+00:00",
+          "verification_id": "5a7bc2ed99674d2082a289d33c64e5f92b6a92ef390896ae80d6e3458a3cf529",
+          "verified_at": "2026-12-13T00:03:29.012927+00:00"
+        },
+        {
+          "cross_source_mean": "48087.355",
+          "cross_source_median": "48087.355",
+          "exact_price": "48084.71",
+          "horizon": 11,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.01100081299959209650853119287",
+          "source_timestamp": "2026-12-12T16:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "48084.71",
+              "close_time": "2026-12-12T16:00:00+00:00",
+              "high": "48291.21",
+              "low": "47958.37",
+              "open": "48003.89",
+              "open_time": "2026-12-12T15:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "294.44380117"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "48090.0",
+              "close_time": "2026-12-12T16:00:00+00:00",
+              "high": "48259.4",
+              "low": "47965.2",
+              "open": "48000.1",
+              "open_time": "2026-12-12T15:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "105.57402582"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T16:00:00+00:00",
+          "verification_id": "b5d86bcdefc734846a8b75d2f348b1e9872c824ab4df0e79f1374cb2e9d5a6bb",
+          "verified_at": "2026-12-13T00:03:29.020719+00:00"
+        },
+        {
+          "cross_source_mean": "47963.235",
+          "cross_source_median": "47963.235",
+          "exact_price": "47967.07",
+          "horizon": 12,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.01599141509116305436862213318",
+          "source_timestamp": "2026-12-12T17:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47967.07",
+              "close_time": "2026-12-12T17:00:00+00:00",
+              "high": "48241.79",
+              "low": "47913.36",
+              "open": "48084.7",
+              "open_time": "2026-12-12T16:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "300.71202347"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47959.4",
+              "close_time": "2026-12-12T17:00:00+00:00",
+              "high": "48235.3",
+              "low": "47894.2",
+              "open": "48088.1",
+              "open_time": "2026-12-12T16:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "159.18931815"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T17:00:00+00:00",
+          "verification_id": "7d1643c616cb7e0e3e2be0f8c642f4dcd604ee2fd4ed1b733fb900fcb640ffd5",
+          "verified_at": "2026-12-13T00:03:29.028833+00:00"
+        },
+        {
+          "cross_source_mean": "47871.09",
+          "cross_source_median": "47871.09",
+          "exact_price": "47872.08",
+          "horizon": 13,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.004136108035141877905850900826",
+          "source_timestamp": "2026-12-12T18:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47872.08",
+              "close_time": "2026-12-12T18:00:00+00:00",
+              "high": "47968.51",
+              "low": "47778.75",
+              "open": "47965.95",
+              "open_time": "2026-12-12T17:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "399.1276449"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47870.1",
+              "close_time": "2026-12-12T18:00:00+00:00",
+              "high": "47959.5",
+              "low": "47768.7",
+              "open": "47959.5",
+              "open_time": "2026-12-12T17:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "179.25670786"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T18:00:00+00:00",
+          "verification_id": "e9e5df13649e2722c633f84d032f4dd37dfa4a8949c9119de2c0c23062fb3db5",
+          "verified_at": "2026-12-13T00:03:29.044467+00:00"
+        },
+        {
+          "cross_source_mean": "47650.89",
+          "cross_source_median": "47650.89",
+          "exact_price": "47652.78",
+          "horizon": 14,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.007932695485855563243414760983",
+          "source_timestamp": "2026-12-12T19:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47652.78",
+              "close_time": "2026-12-12T19:00:00+00:00",
+              "high": "47910.61",
+              "low": "47624.63",
+              "open": "47872.09",
+              "open_time": "2026-12-12T18:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "249.51163972"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47649.0",
+              "close_time": "2026-12-12T19:00:00+00:00",
+              "high": "47900.0",
+              "low": "47593.0",
+              "open": "47869.3",
+              "open_time": "2026-12-12T18:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "153.78429957"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T19:00:00+00:00",
+          "verification_id": "f7efef5a7599fe2e083f39743f21aa424638b6ceed84270941140f00fedda308",
+          "verified_at": "2026-12-13T00:03:29.052277+00:00"
+        },
+        {
+          "cross_source_mean": "47755.425",
+          "cross_source_median": "47755.425",
+          "exact_price": "47757.05",
+          "horizon": 15,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.006805509531116098328095708498",
+          "source_timestamp": "2026-12-12T20:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47757.05",
+              "close_time": "2026-12-12T20:00:00+00:00",
+              "high": "47814.53",
+              "low": "47635.31",
+              "open": "47652.78",
+              "open_time": "2026-12-12T19:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "165.41134433"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47753.8",
+              "close_time": "2026-12-12T20:00:00+00:00",
+              "high": "47807.7",
+              "low": "47631.1",
+              "open": "47649.1",
+              "open_time": "2026-12-12T19:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "109.68660538"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T20:00:00+00:00",
+          "verification_id": "bb7595595ea23f9849d1154d3fcd7a41953f5d3602a092175d3300d403bb71c4",
+          "verified_at": "2026-12-13T00:03:29.060261+00:00"
+        },
+        {
+          "cross_source_mean": "47795.955",
+          "cross_source_median": "47795.955",
+          "exact_price": "47799.81",
+          "horizon": 16,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.01613107217964365394519264235",
+          "source_timestamp": "2026-12-12T21:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47799.81",
+              "close_time": "2026-12-12T21:00:00+00:00",
+              "high": "47848.55",
+              "low": "47700.01",
+              "open": "47757.04",
+              "open_time": "2026-12-12T20:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "137.94976595"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47792.1",
+              "close_time": "2026-12-12T21:00:00+00:00",
+              "high": "47844.9",
+              "low": "47703.1",
+              "open": "47753.8",
+              "open_time": "2026-12-12T20:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "89.26964717"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T21:00:00+00:00",
+          "verification_id": "2ac83b0c963fa64524bf66e03aaf81c0d85b5fbfcb8977607d76df0c00dcd01e",
+          "verified_at": "2026-12-13T00:03:29.068464+00:00"
+        },
+        {
+          "cross_source_mean": "47990.405",
+          "cross_source_median": "47990.405",
+          "exact_price": "47993.91",
+          "horizon": 17,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.01460708656240763127546016751",
+          "source_timestamp": "2026-12-12T22:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47993.91",
+              "close_time": "2026-12-12T22:00:00+00:00",
+              "high": "48081.12",
+              "low": "47799.38",
+              "open": "47799.82",
+              "open_time": "2026-12-12T21:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "143.13217926"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47986.9",
+              "close_time": "2026-12-12T22:00:00+00:00",
+              "high": "48076.1",
+              "low": "47792.2",
+              "open": "47792.2",
+              "open_time": "2026-12-12T21:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "113.37484563"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T22:00:00+00:00",
+          "verification_id": "296cf89617c6f9d699631957b38c28f5ce0276d82ad59dc95c263ec698846590",
+          "verified_at": "2026-12-13T00:03:29.076242+00:00"
+        },
+        {
+          "cross_source_mean": "48025.745",
+          "cross_source_median": "48025.745",
+          "exact_price": "48026.69",
+          "horizon": 18,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.003935389237584966146803136526",
+          "source_timestamp": "2026-12-12T23:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "48026.69",
+              "close_time": "2026-12-12T23:00:00+00:00",
+              "high": "48147.73",
+              "low": "47953.03",
+              "open": "47993.9",
+              "open_time": "2026-12-12T22:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "197.45676727"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "48024.8",
+              "close_time": "2026-12-12T23:00:00+00:00",
+              "high": "48137.9",
+              "low": "47949.8",
+              "open": "47986.9",
+              "open_time": "2026-12-12T22:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "117.21895578"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-12T23:00:00+00:00",
+          "verification_id": "0dc6fd2862d0df84c40efd46c6fdd66651ad6a753142014d6c9e5acac3ab618d",
+          "verified_at": "2026-12-13T00:03:29.084082+00:00"
+        },
+        {
+          "cross_source_mean": "47604.295",
+          "cross_source_median": "47604.295",
+          "exact_price": "47606.49",
+          "horizon": 19,
+          "prediction_id": "915c28cac229234fb482b87c92fed2d06d917cc3ea49b331dc3e37da877bbd79",
+          "provider": "coinbase",
+          "schema_version": 1,
+          "source_spread_pct": "0.009221856977400883680768720553",
+          "source_timestamp": "2026-12-13T00:00:00+00:00",
+          "sources": [
+            {
+              "available_at": "2026-12-13T00:03:28.621952+00:00",
+              "close": "47606.49",
+              "close_time": "2026-12-13T00:00:00+00:00",
+              "high": "48030.28",
+              "low": "47387.47",
+              "open": "48026.7",
+              "open_time": "2026-12-12T23:00:00+00:00",
+              "provider": "coinbase",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.621952+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "coinbase",
+              "volume": "406.30885571"
+            },
+            {
+              "available_at": "2026-12-13T00:03:28.857987+00:00",
+              "close": "47602.1",
+              "close_time": "2026-12-13T00:00:00+00:00",
+              "high": "48025.0",
+              "low": "47383.4",
+              "open": "48024.9",
+              "open_time": "2026-12-12T23:00:00+00:00",
+              "provider": "kraken",
+              "quote_currency": "USD",
+              "retrieved_at": "2026-12-13T00:03:28.857987+00:00",
+              "status": "CLOSED",
+              "symbol": "BTC/USD",
+              "venue": "kraken",
+              "volume": "214.78003168"
+            }
+          ],
+          "status": "VERIFIED",
+          "target_timestamp": "2026-12-13T00:00:00+00:00",
+          "verification_id": "41e0c8e9554003d1145fff90dba870179c2626efbbbd2b344a109d1a73213dc0",
+          "verified_at": "2026-12-13T00:03:29.092091+00:00"
         }
       ],
       "errors": [
@@ -57467,6 +58300,142 @@
           "actual": "47557.3",
           "absolute_error": "100.11015625",
           "absolute_percentage_error": "0.2105042890365937511170735092"
+        },
+        {
+          "horizon": 3,
+          "target_timestamp": "2026-12-12T08:00:00+00:00",
+          "forecast": "47695.91796875",
+          "actual": "47463.56",
+          "absolute_error": "232.35796875",
+          "absolute_percentage_error": "0.4895502333790385719065320848"
+        },
+        {
+          "horizon": 4,
+          "target_timestamp": "2026-12-12T09:00:00+00:00",
+          "forecast": "47677.6328125",
+          "actual": "47544.22",
+          "absolute_error": "133.4128125",
+          "absolute_percentage_error": "0.2806078478098915073167674220"
+        },
+        {
+          "horizon": 5,
+          "target_timestamp": "2026-12-12T10:00:00+00:00",
+          "forecast": "47669.65234375",
+          "actual": "47624.65",
+          "absolute_error": "45.00234375",
+          "absolute_percentage_error": "0.09449380467887952982331628684"
+        },
+        {
+          "horizon": 6,
+          "target_timestamp": "2026-12-12T11:00:00+00:00",
+          "forecast": "47697.1171875",
+          "actual": "47693.71",
+          "absolute_error": "3.4071875",
+          "absolute_percentage_error": "0.007143892769088418577627951359"
+        },
+        {
+          "horizon": 7,
+          "target_timestamp": "2026-12-12T12:00:00+00:00",
+          "forecast": "47720.4765625",
+          "actual": "47646.07",
+          "absolute_error": "74.4065625",
+          "absolute_percentage_error": "0.1561651622054032997894684703"
+        },
+        {
+          "horizon": 8,
+          "target_timestamp": "2026-12-12T13:00:00+00:00",
+          "forecast": "47768.1328125",
+          "actual": "47730.6",
+          "absolute_error": "37.5328125",
+          "absolute_percentage_error": "0.07863469660972206509031941773"
+        },
+        {
+          "horizon": 9,
+          "target_timestamp": "2026-12-12T14:00:00+00:00",
+          "forecast": "47808.8046875",
+          "actual": "47836.75",
+          "absolute_error": "27.9453125",
+          "absolute_percentage_error": "0.05841808337731973848557855624"
+        },
+        {
+          "horizon": 10,
+          "target_timestamp": "2026-12-12T15:00:00+00:00",
+          "forecast": "47818.734375",
+          "actual": "48003.9",
+          "absolute_error": "185.165625",
+          "absolute_percentage_error": "0.3857303781567747620505833901"
+        },
+        {
+          "horizon": 11,
+          "target_timestamp": "2026-12-12T16:00:00+00:00",
+          "forecast": "47826.71875",
+          "actual": "48084.71",
+          "absolute_error": "257.99125",
+          "absolute_percentage_error": "0.5365348985155572322262107851"
+        },
+        {
+          "horizon": 12,
+          "target_timestamp": "2026-12-12T17:00:00+00:00",
+          "forecast": "47820.390625",
+          "actual": "47967.07",
+          "absolute_error": "146.679375",
+          "absolute_percentage_error": "0.3057918171779097618428642817"
+        },
+        {
+          "horizon": 13,
+          "target_timestamp": "2026-12-12T18:00:00+00:00",
+          "forecast": "47777.015625",
+          "actual": "47872.08",
+          "absolute_error": "95.064375",
+          "absolute_percentage_error": "0.1985799969418500303308316664"
+        },
+        {
+          "horizon": 14,
+          "target_timestamp": "2026-12-12T19:00:00+00:00",
+          "forecast": "47777.9609375",
+          "actual": "47652.78",
+          "absolute_error": "125.1809375",
+          "absolute_percentage_error": "0.2626938816581110273104738066"
+        },
+        {
+          "horizon": 15,
+          "target_timestamp": "2026-12-12T20:00:00+00:00",
+          "forecast": "47805.8984375",
+          "actual": "47757.05",
+          "absolute_error": "48.8484375",
+          "absolute_percentage_error": "0.1022852908628150189343772281"
+        },
+        {
+          "horizon": 16,
+          "target_timestamp": "2026-12-12T21:00:00+00:00",
+          "forecast": "47831.9140625",
+          "actual": "47799.81",
+          "absolute_error": "32.1040625",
+          "absolute_percentage_error": "0.06716357763765169777871502000"
+        },
+        {
+          "horizon": 17,
+          "target_timestamp": "2026-12-12T22:00:00+00:00",
+          "forecast": "47856.60546875",
+          "actual": "47993.91",
+          "absolute_error": "137.30453125",
+          "absolute_percentage_error": "0.2860874041102298187415861721"
+        },
+        {
+          "horizon": 18,
+          "target_timestamp": "2026-12-12T23:00:00+00:00",
+          "forecast": "47895.109375",
+          "actual": "48026.69",
+          "absolute_error": "131.580625",
+          "absolute_percentage_error": "0.2739739611453548016738192867"
+        },
+        {
+          "horizon": 19,
+          "target_timestamp": "2026-12-13T00:00:00+00:00",
+          "forecast": "47871.2421875",
+          "actual": "47606.49",
+          "absolute_error": "264.7521875",
+          "absolute_percentage_error": "0.5561262498033356376410023087"
         }
       ],
       "window_statistics": null,
@@ -109293,28 +110262,28 @@
     "metric_definition": "mae_log_return_pct and rmse_log_return_pct are 100 * |log(forecast/origin) - log(actual/origin)| averaged over verified horizons. Scale-free. direction_accuracy = fraction of horizons where sign(log-return forecast) == sign(log-return actual), relative to forecast origin.",
     "summary": {
       "persistence": {
-        "mae_log_return_pct": 1.303815,
-        "rmse_log_return_pct": 2.203611,
+        "mae_log_return_pct": 1.294964,
+        "rmse_log_return_pct": 2.192292,
         "direction_accuracy": null,
-        "n_verified_targets": 1514
+        "n_verified_targets": 1531
       },
       "drift": {
-        "mae_log_return_pct": 1.349946,
-        "rmse_log_return_pct": 2.214793,
-        "direction_accuracy": 0.4762,
-        "n_verified_targets": 1514
+        "mae_log_return_pct": 1.346094,
+        "rmse_log_return_pct": 2.205678,
+        "direction_accuracy": 0.4722,
+        "n_verified_targets": 1531
       },
       "arima": {
-        "mae_log_return_pct": 1.349946,
-        "rmse_log_return_pct": 2.214793,
-        "direction_accuracy": 0.4762,
-        "n_verified_targets": 1514
+        "mae_log_return_pct": 1.346094,
+        "rmse_log_return_pct": 2.205678,
+        "direction_accuracy": 0.4722,
+        "n_verified_targets": 1531
       },
       "timesfm": {
-        "mae_log_return_pct": 1.383323,
-        "rmse_log_return_pct": 2.283889,
-        "direction_accuracy": 0.498,
-        "n_verified_targets": 1514
+        "mae_log_return_pct": 1.370667,
+        "rmse_log_return_pct": 2.271386,
+        "direction_accuracy": 0.5023,
+        "n_verified_targets": 1531
       }
     },
     "per_prediction": [
@@ -136872,10 +137841,10 @@
             ],
             "origin_price": 47552.12890625,
             "metrics": {
-              "n_verified": 2,
+              "n_verified": 19,
               "n_direction": 0,
-              "mae_log_return": 0.110125,
-              "rmse_log_return": 0.148251,
+              "mae_log_return": 0.464921,
+              "rmse_log_return": 0.581241,
               "direction_accuracy": null,
               "per_horizon": [
                 {
@@ -136894,71 +137863,122 @@
                 },
                 {
                   "horizon": 3,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": -0.18643,
+                  "log_ae": 0.18643
                 },
                 {
                   "horizon": 4,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": -0.016633,
+                  "log_ae": 0.016633
                 },
                 {
                   "horizon": 5,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.152392,
+                  "log_ae": 0.152392
                 },
                 {
                   "horizon": 6,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.297296,
+                  "log_ae": 0.297296
                 },
                 {
                   "horizon": 7,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.197359,
+                  "log_ae": 0.197359
                 },
                 {
                   "horizon": 8,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.374614,
+                  "log_ae": 0.374614
                 },
                 {
                   "horizon": 9,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.596761,
+                  "log_ae": 0.596761
                 },
                 {
                   "horizon": 10,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.94557,
+                  "log_ae": 0.94557
                 },
                 {
                   "horizon": 11,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 1.113769,
+                  "log_ae": 1.113769
                 },
                 {
                   "horizon": 12,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.868817,
+                  "log_ae": 0.868817
                 },
                 {
                   "horizon": 13,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.670589,
+                  "log_ae": 0.670589
                 },
                 {
                   "horizon": 14,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.211441,
+                  "log_ae": 0.211441
                 },
                 {
                   "horizon": 15,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.430014,
+                  "log_ae": 0.430014
                 },
                 {
                   "horizon": 16,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.51951,
+                  "log_ae": 0.51951
                 },
                 {
                   "horizon": 17,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.924757,
+                  "log_ae": 0.924757
                 },
                 {
                   "horizon": 18,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.993034,
+                  "log_ae": 0.993034
                 },
                 {
                   "horizon": 19,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.0,
+                  "lr_actual": 0.114254,
+                  "log_ae": 0.114254
                 },
                 {
                   "horizon": 20,
@@ -137013,11 +138033,11 @@
             ],
             "origin_price": 47552.12890625,
             "metrics": {
-              "n_verified": 2,
-              "n_direction": 2,
-              "mae_log_return": 0.133469,
-              "rmse_log_return": 0.136635,
-              "direction_accuracy": 0.5,
+              "n_verified": 19,
+              "n_direction": 19,
+              "mae_log_return": 0.911486,
+              "rmse_log_return": 1.069641,
+              "direction_accuracy": 0.1579,
               "per_horizon": [
                 {
                   "horizon": 1,
@@ -137035,71 +138055,122 @@
                 },
                 {
                   "horizon": 3,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.140063,
+                  "lr_actual": -0.18643,
+                  "log_ae": 0.046367
                 },
                 {
                   "horizon": 4,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.186795,
+                  "lr_actual": -0.016633,
+                  "log_ae": 0.170161
                 },
                 {
                   "horizon": 5,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.233548,
+                  "lr_actual": 0.152392,
+                  "log_ae": 0.38594
                 },
                 {
                   "horizon": 6,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.280323,
+                  "lr_actual": 0.297296,
+                  "log_ae": 0.577619
                 },
                 {
                   "horizon": 7,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.32712,
+                  "lr_actual": 0.197359,
+                  "log_ae": 0.524479
                 },
                 {
                   "horizon": 8,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.373939,
+                  "lr_actual": 0.374614,
+                  "log_ae": 0.748553
                 },
                 {
                   "horizon": 9,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.42078,
+                  "lr_actual": 0.596761,
+                  "log_ae": 1.017541
                 },
                 {
                   "horizon": 10,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.467643,
+                  "lr_actual": 0.94557,
+                  "log_ae": 1.413212
                 },
                 {
                   "horizon": 11,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.514527,
+                  "lr_actual": 1.113769,
+                  "log_ae": 1.628296
                 },
                 {
                   "horizon": 12,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.561434,
+                  "lr_actual": 0.868817,
+                  "log_ae": 1.430251
                 },
                 {
                   "horizon": 13,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.608363,
+                  "lr_actual": 0.670589,
+                  "log_ae": 1.278952
                 },
                 {
                   "horizon": 14,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.655314,
+                  "lr_actual": 0.211441,
+                  "log_ae": 0.866755
                 },
                 {
                   "horizon": 15,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.702286,
+                  "lr_actual": 0.430014,
+                  "log_ae": 1.1323
                 },
                 {
                   "horizon": 16,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.749281,
+                  "lr_actual": 0.51951,
+                  "log_ae": 1.268792
                 },
                 {
                   "horizon": 17,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.796298,
+                  "lr_actual": 0.924757,
+                  "log_ae": 1.721055
                 },
                 {
                   "horizon": 18,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.843337,
+                  "lr_actual": 0.993034,
+                  "log_ae": 1.836371
                 },
                 {
                   "horizon": 19,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.890399,
+                  "lr_actual": 0.114254,
+                  "log_ae": 1.004652
                 },
                 {
                   "horizon": 20,
@@ -137154,11 +138225,11 @@
             ],
             "origin_price": 47552.12890625,
             "metrics": {
-              "n_verified": 2,
-              "n_direction": 2,
-              "mae_log_return": 0.133469,
-              "rmse_log_return": 0.136635,
-              "direction_accuracy": 0.5,
+              "n_verified": 19,
+              "n_direction": 19,
+              "mae_log_return": 0.911486,
+              "rmse_log_return": 1.069641,
+              "direction_accuracy": 0.1579,
               "per_horizon": [
                 {
                   "horizon": 1,
@@ -137176,71 +138247,122 @@
                 },
                 {
                   "horizon": 3,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.140063,
+                  "lr_actual": -0.18643,
+                  "log_ae": 0.046367
                 },
                 {
                   "horizon": 4,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.186795,
+                  "lr_actual": -0.016633,
+                  "log_ae": 0.170161
                 },
                 {
                   "horizon": 5,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.233548,
+                  "lr_actual": 0.152392,
+                  "log_ae": 0.38594
                 },
                 {
                   "horizon": 6,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.280323,
+                  "lr_actual": 0.297296,
+                  "log_ae": 0.577619
                 },
                 {
                   "horizon": 7,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.32712,
+                  "lr_actual": 0.197359,
+                  "log_ae": 0.524479
                 },
                 {
                   "horizon": 8,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.373939,
+                  "lr_actual": 0.374614,
+                  "log_ae": 0.748553
                 },
                 {
                   "horizon": 9,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.42078,
+                  "lr_actual": 0.596761,
+                  "log_ae": 1.017541
                 },
                 {
                   "horizon": 10,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.467643,
+                  "lr_actual": 0.94557,
+                  "log_ae": 1.413212
                 },
                 {
                   "horizon": 11,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.514527,
+                  "lr_actual": 1.113769,
+                  "log_ae": 1.628296
                 },
                 {
                   "horizon": 12,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.561434,
+                  "lr_actual": 0.868817,
+                  "log_ae": 1.430251
                 },
                 {
                   "horizon": 13,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.608363,
+                  "lr_actual": 0.670589,
+                  "log_ae": 1.278952
                 },
                 {
                   "horizon": 14,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.655314,
+                  "lr_actual": 0.211441,
+                  "log_ae": 0.866755
                 },
                 {
                   "horizon": 15,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.702286,
+                  "lr_actual": 0.430014,
+                  "log_ae": 1.1323
                 },
                 {
                   "horizon": 16,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.749281,
+                  "lr_actual": 0.51951,
+                  "log_ae": 1.268792
                 },
                 {
                   "horizon": 17,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.796298,
+                  "lr_actual": 0.924757,
+                  "log_ae": 1.721055
                 },
                 {
                   "horizon": 18,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.843337,
+                  "lr_actual": 0.993034,
+                  "log_ae": 1.836371
                 },
                 {
                   "horizon": 19,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": -0.890399,
+                  "lr_actual": 0.114254,
+                  "log_ae": 1.004652
                 },
                 {
                   "horizon": 20,
@@ -137296,11 +138418,11 @@
             ],
             "origin_price": 47552.12890625,
             "metrics": {
-              "n_verified": 2,
-              "n_direction": 2,
-              "mae_log_return": 0.262491,
-              "rmse_log_return": 0.267633,
-              "direction_accuracy": 0.5,
+              "n_verified": 19,
+              "n_direction": 19,
+              "mae_log_return": 0.24552,
+              "rmse_log_return": 0.292357,
+              "direction_accuracy": 0.8421,
               "per_horizon": [
                 {
                   "horizon": 1,
@@ -137318,71 +138440,122 @@
                 },
                 {
                   "horizon": 3,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.301926,
+                  "lr_actual": -0.18643,
+                  "log_ae": 0.488356
                 },
                 {
                   "horizon": 4,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.263581,
+                  "lr_actual": -0.016633,
+                  "log_ae": 0.280215
                 },
                 {
                   "horizon": 5,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.246842,
+                  "lr_actual": 0.152392,
+                  "log_ae": 0.094449
                 },
                 {
                   "horizon": 6,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.30444,
+                  "lr_actual": 0.297296,
+                  "log_ae": 0.007144
                 },
                 {
                   "horizon": 7,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.353402,
+                  "lr_actual": 0.197359,
+                  "log_ae": 0.156043
                 },
                 {
                   "horizon": 8,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.453218,
+                  "lr_actual": 0.374614,
+                  "log_ae": 0.078604
                 },
                 {
                   "horizon": 9,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.538326,
+                  "lr_actual": 0.596761,
+                  "log_ae": 0.058435
                 },
                 {
                   "horizon": 10,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.559094,
+                  "lr_actual": 0.94557,
+                  "log_ae": 0.386476
                 },
                 {
                   "horizon": 11,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.575789,
+                  "lr_actual": 1.113769,
+                  "log_ae": 0.537979
                 },
                 {
                   "horizon": 12,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.562557,
+                  "lr_actual": 0.868817,
+                  "log_ae": 0.30626
                 },
                 {
                   "horizon": 13,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.471812,
+                  "lr_actual": 0.670589,
+                  "log_ae": 0.198777
                 },
                 {
                   "horizon": 14,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.47379,
+                  "lr_actual": 0.211441,
+                  "log_ae": 0.262349
                 },
                 {
                   "horizon": 15,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.532247,
+                  "lr_actual": 0.430014,
+                  "log_ae": 0.102233
                 },
                 {
                   "horizon": 16,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.586651,
+                  "lr_actual": 0.51951,
+                  "log_ae": 0.067141
                 },
                 {
                   "horizon": 17,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.638259,
+                  "lr_actual": 0.924757,
+                  "log_ae": 0.286497
                 },
                 {
                   "horizon": 18,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.718684,
+                  "lr_actual": 0.993034,
+                  "log_ae": 0.27435
                 },
                 {
                   "horizon": 19,
-                  "verified": false
+                  "verified": true,
+                  "lr_forecast": 0.668839,
+                  "lr_actual": 0.114254,
+                  "log_ae": 0.554586
                 },
                 {
                   "horizon": 20,
@@ -162450,10 +163623,10 @@
         "timestamp": "2026-12-12T05:59:07.230997+00:00"
       }
     ],
-    "latest_valid_observation": "2026-12-12T07:00:00+00:00",
+    "latest_valid_observation": "2026-12-13T00:00:00+00:00",
     "latest_prediction": "2026-12-12T05:59:11.677915+00:00",
-    "latest_verification": "2026-12-12T07:42:22.224991+00:00",
-    "pending_verifications": 22,
+    "latest_verification": "2026-12-13T00:03:29.092091+00:00",
+    "pending_verifications": 5,
     "invalid_predictions": 0,
     "timesfm_status": "GENERATED",
     "storage_status": "INTEGRITY_CHECK_PASSED",
